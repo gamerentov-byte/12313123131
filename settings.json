@@ -1,0 +1,26 @@
+{
+  "welcome_message": "Добро пожаловать в наш магазин!\n\nНе нужно уточнять тут ли я, работает круглосуточная авто-выдача.\nЕсли объявление есть - звезды в наличии.\nЕсли вы указали username неверно - возврата не будет! Вводите данные внимательно!\n\nЕсли есть дополнительные проблемы - !админ\n\nПосле получения звезд, оставьте отзыв, пожалуйста!",
+  "after_complete_message": "Благодарю за покупку, хорошего времяпрепровождения!",
+  "review_reply_message": "Благодарю за покупку <3",
+  "notify_errors": true,
+  "notify_user_messages": false,
+  "notify_sales": true,
+  "notify_admin_calls": true,
+  "notify_low_balance": true,
+  "notify_new_reviews": true,
+  "feature_auto_buy_stars": true,
+  "feature_auto_raise": true,
+  "feature_auto_welcome": true,
+  "feature_auto_after_complete": true,
+  "feature_auto_review_reply": true,
+  "feature_ton_guard": true,
+  "lots_deactivated_by_guard": false,
+  "deactivated_lot_ids": [],
+  "stats": {
+    "total_sales": 9,
+    "total_stars_sold": 450,
+    "total_errors": 33,
+    "total_lifts": 16
+  },
+  "ton_wallet_address": ""
+}

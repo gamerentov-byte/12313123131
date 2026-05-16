@@ -1,0 +1,8 @@
+FunPayAPI
+aiogram>=3.4.0
+aiohttp
+python-dotenv
+requests
+beautifulsoup4
+lxml
+requests-toolbelt
